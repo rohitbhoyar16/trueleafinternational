@@ -401,6 +401,35 @@ $('form').addEventListener('submit',e=>{
  $('out').classList.add('show');$('out').scrollIntoView({behavior:'smooth',block:'nearest'});
 });
 $('copy').addEventListener('click',()=>{try{navigator.clipboard.writeText(msg).then(()=>toast('Message copied'),()=>toast('Select the text above to copy'))}catch(e){toast('Select the text above to copy')}});
+
+/* Magnetic UI: elements lean a few px toward the pointer when it comes near (mouse/trackpad only, off for reduced motion) */
+const MAG='.btn,.tab,.links a,.brand,.step .dot,.mini,.why>div,.ph,.c,.float,.chk label,.values span,.mission,.panel,.sdesc,footer nav a,.copy a,input,select,textarea,.ticks li';
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(fine&&!still){
+  const RANGE=28,pos=new WeakMap();let px=-1e4,py=-1e4,raf=0;
+  const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+  addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;px=e.clientX;py=e.clientY;kick()},{passive:true});
+  document.documentElement.addEventListener('pointerleave',()=>{px=py=-1e4;kick()});
+  addEventListener('scroll',kick,{passive:true});
+  function tick(){
+    raf=0;let busy=false;
+    for(const el of document.querySelectorAll(MAG)){
+      const r=el.getBoundingClientRect();if(!r.width)continue;
+      const s=pos.get(el)||{x:0,y:0};
+      const dx=px-(r.left+r.width/2-s.x),dy=py-(r.top+r.height/2-s.y);
+      const ex=r.width/2+RANGE,ey=r.height/2+RANGE;let tx=0,ty=0;
+      if(Math.abs(dx)<ex&&Math.abs(dy)<ey){
+        const max=el.matches('.float')?10:el.matches('input,select,textarea')?2:r.width>420?3:6;
+        tx=dx/ex*max;ty=dy/ey*max;
+      }
+      s.x+=(tx-s.x)*.2;s.y+=(ty-s.y)*.2;
+      if(Math.abs(tx-s.x)>.05||Math.abs(ty-s.y)>.05)busy=true;else{s.x=tx;s.y=ty}
+      pos.set(el,s);
+      el.style.translate=(s.x||s.y)?s.x.toFixed(2)+'px '+s.y.toFixed(2)+'px':'';
+    }
+    if(busy)kick();
+  }
+}
 }
 </script>
 </body>

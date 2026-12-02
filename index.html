@@ -33,7 +33,7 @@ p{margin:0 0 1em;max-width:68ch}
 .btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .gold{background:var(--gold);color:#1b1404}.ghost{border-color:rgba(255,255,255,.55);color:#fff}
 .wa{background:#1fa855;color:#fff}
-svg.i{width:20px;height:20px;flex:none}
+.i{width:24px;height:24px;flex:none;display:block}
 /* nav */
 header{position:sticky;top:0;z-index:20;background:var(--leaf);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
 .nav{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto}
@@ -134,8 +134,9 @@ footer .big{font-size:clamp(26px,3vw,36px);font-weight:800;color:#fff;margin:0 0
 footer nav{display:flex;flex-wrap:wrap;gap:4px 16px}
 footer nav a{text-decoration:none;padding:6px 0}
 .copy{max-width:1240px;margin:28px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
-.float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);color:#fff}
-.float svg{width:30px;height:30px}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:64px;height:64px;display:block}
+.float img{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.28));transition:transform .2s}
+.float:hover img{transform:scale(1.08)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);opacity:0;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;transition:.3s;z-index:40;pointer-events:none}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -143,7 +144,6 @@ footer nav a{text-decoration:none;padding:6px 0}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="leaf" viewBox="0 0 40 40"><path d="M8 32C6 18 16 6 34 6c1 17-9 28-24 27" fill="#f4b41a"/><path d="M9 32C15 24 21 18 28 12" stroke="#0e4d36" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
-  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.6 7.6c.3-.6.6-.6.9-.6h.6c.2 0 .5 0 .7.5l.9 2.1c.1.2.1.5-.1.7l-.6.7c-.2.2-.2.4 0 .7.5.9 1.8 2.3 3.3 2.8.3.1.5.1.7-.1l.8-1c.2-.2.4-.3.7-.2l2 1c.3.1.4.3.4.5 0 .6-.3 1.5-1 1.9-.8.5-2 .6-4.1-.4-2.4-1.2-4-3.6-4.5-4.6-.6-1.2-.5-2.3-.1-2.9z" fill="currentColor"/></symbol>
   <symbol id="ok" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#0e4d36"/><path d="M12 20.5l5.5 5.5L28.5 14" fill="none" stroke="#f4b41a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -154,7 +154,7 @@ footer nav a{text-decoration:none;padding:6px 0}
     <nav class="links" id="links">
       <a href="#about">About</a><a href="#strengths">Strengths</a><a href="#process">Process</a><a href="#products">Products</a><a href="#why">Why us</a><a href="#contact">Contact</a>
     </nav>
-    <a class="btn wa" href="https://wa.me/917219582987" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>WhatsApp</a>
+    <a class="btn wa" href="https://wa.me/917219582987" target="_blank" rel="noopener"><img class="i" src="whatsapp.png" alt="" width="24" height="24">WhatsApp</a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>
 </header>
@@ -166,7 +166,7 @@ footer nav a{text-decoration:none;padding:6px 0}
       <p class="lead">TRUELEAF INTERNATIONAL is an emerging India-based international trading and export-oriented concern — dependable sourcing, customised products and competitive business solutions for buyers worldwide.</p>
       <div class="ctas">
         <a class="btn gold" href="#inquiry">Send a sourcing inquiry</a>
-        <a class="btn ghost" href="https://wa.me/917219582987?text=Hello%20TrueLeaf%20International%2C%20I%27d%20like%20to%20discuss%20a%20sourcing%20requirement." target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>Chat on WhatsApp</a>
+        <a class="btn ghost" href="https://wa.me/917219582987?text=Hello%20TrueLeaf%20International%2C%20I%27d%20like%20to%20discuss%20a%20sourcing%20requirement." target="_blank" rel="noopener"><img class="i" src="whatsapp.png" alt="" width="24" height="24">Chat on WhatsApp</a>
       </div>
     </div>
     <div class="pic">
@@ -285,13 +285,13 @@ footer nav a{text-decoration:none;padding:6px 0}
         <div class="chk" id="svc" style="margin-top:6px"></div></div>
       <label class="full">Message<textarea id="f-msg" placeholder="Anything else we should know — quality standards, timelines, certifications…"></textarea></label>
       <div class="full" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-        <button class="btn wa" type="submit"><svg class="i"><use href="#wa"/></svg>Prepare my inquiry</button>
+        <button class="btn wa" type="submit"><img class="i" src="whatsapp.png" alt="" width="24" height="24">Prepare my inquiry</button>
         <span class="err" id="err" role="alert"></span>
       </div>
       <div class="out" id="out">
         <pre id="preview"></pre>
         <div class="row">
-          <a class="btn wa" id="send-wa" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>Send on WhatsApp</a>
+          <a class="btn wa" id="send-wa" target="_blank" rel="noopener"><img class="i" src="whatsapp.png" alt="" width="24" height="24">Send on WhatsApp</a>
           <a class="btn mail" id="send-mail">Send by email</a>
           <button class="btn mini" type="button" id="copy">Copy message</button>
         </div>
@@ -328,7 +328,7 @@ footer nav a{text-decoration:none;padding:6px 0}
   <div class="copy"><span>© <span id="yr"></span> TRUELEAF INTERNATIONAL. All rights reserved.</span><a href="mailto:trueleafinternational@gmail.com">trueleafinternational@gmail.com</a></div>
 </footer>
 
-<a class="float" href="https://wa.me/917219582987?text=Hello%20TrueLeaf%20International" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg><use href="#wa"/></svg></a>
+<a class="float" href="https://wa.me/917219582987?text=Hello%20TrueLeaf%20International" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><img src="whatsapp.png" alt="" width="64" height="64"></a>
 <div class="toast" id="toast"></div>
 
 <script>

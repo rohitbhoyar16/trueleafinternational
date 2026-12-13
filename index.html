@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TrueLeaf International</title>
 <meta name="description" content="TRUELEAF INTERNATIONAL — India-based international trading and export concern. Quality sourcing, private labelling and professional export coordination.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta property="og:title" content="TrueLeaf International — Natural Goodness. Global Reach.">
+<meta property="og:description" content="India-based export and sourcing partner for Makhana, Moringa Powder, Turmeric and Guar Gum Powder.">
+<meta property="og:image" content="images/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -31,19 +36,23 @@ p{margin:0 0 1em;max-width:68ch}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Archivo,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn:disabled{opacity:.6;cursor:wait}
 .gold{background:var(--gold);color:#1b1404}.ghost{border-color:rgba(255,255,255,.55);color:#fff}
 .wa{background:#1fa855;color:#fff}
 .i{width:24px;height:24px;flex:none;display:block}
 /* nav */
-header{position:sticky;top:0;z-index:20;background:var(--leaf);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
-.nav{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:#fff;color:var(--leaf);box-shadow:0 1px 0 rgba(0,0,0,.08),0 6px 20px rgba(0,0,0,.05)}
+.nav{display:flex;align-items:center;gap:20px;padding:8px max(5vw,16px);max-width:1340px;margin:0 auto}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;line-height:1.05}
 .brand small{display:block;font-weight:500;font-size:12px;opacity:.8}
+.brand img{height:60px;width:auto;display:block}
+.flogo{display:inline-block;background:#fff;border-radius:16px;padding:12px 18px}
+.flogo img{height:110px;width:auto;display:block}
 .links{display:flex;gap:4px;margin-left:auto}
-.links a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500}
-.links a:hover{background:rgba(255,255,255,.1)}
-.menu{display:none;margin-left:auto;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
-@media(max-width:900px){.menu{display:block}.links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--leaf);padding:8px 16px 16px}.links.open{display:flex}.nav .wa{display:none}}
+.links a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;color:#0e4d36}
+.links a:hover{background:#eef3ec}
+.menu{display:none;margin-left:auto;background:none;border:0;color:#0e4d36;width:44px;height:44px;cursor:pointer}
+@media(max-width:900px){.menu{display:block}.links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;padding:8px 16px 16px;box-shadow:0 12px 20px rgba(0,0,0,.08)}.links.open{display:flex}.nav .wa{display:none}}
 /* hero */
 .hero{background:var(--leaf);color:#fff;padding:clamp(36px,5vw,72px) max(5vw,16px) 0;overflow:hidden}
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;max-width:1240px;margin:0 auto}
@@ -185,7 +194,7 @@ textarea{min-height:110px;resize:vertical}
 .out .row{display:flex;flex-wrap:wrap;gap:10px}
 .mail{background:var(--leaf);color:#fff}
 /* contact */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:28px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
 .c h3{font-size:17px;margin-bottom:6px;color:var(--mute);font-weight:600}
 .c a,.c strong{font-size:18px;font-weight:700;overflow-wrap:anywhere;text-decoration:none;display:block}
@@ -196,7 +205,7 @@ footer{background:#0a3a29;color:#d3e6da;padding:48px max(5vw,16px) 28px}
 footer .big{font-size:clamp(26px,3vw,36px);font-weight:800;color:#fff;margin:0 0 6px}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 16px}
 footer nav a{text-decoration:none;padding:6px 0}
-.copy{max-width:1240px;margin:28px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.copy{max-width:1240px;margin:28px auto 0;padding:18px 80px 0 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
 .float{position:fixed;right:18px;bottom:18px;z-index:30;width:64px;height:64px;display:block}
 .float img{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.28));transition:transform .2s}
 .float:hover img{transform:scale(1.08)}
@@ -215,8 +224,7 @@ footer nav a{text-decoration:none;padding:6px 0}
 
 <header>
   <div class="nav">
-    <!-- LOGO PLACEHOLDER: replace the <svg> below with <img src="your-logo.png" alt="TrueLeaf International" height="40"> -->
-    <a class="brand" href="#top"><svg width="38" height="38"><use href="#leaf"/></svg><span>TRUELEAF<small>INTERNATIONAL</small></span></a>
+    <a class="brand" href="#top"><img src="images/logo.png" alt="TrueLeaf International — Natural Goodness. Global Reach." width="87" height="60"></a>
     <nav class="links" id="links">
       <a href="#about">About</a><a href="#strengths">Strengths</a><a href="#process">Process</a><a href="#products">Products</a><a href="#why">Why us</a><a href="#contact">Contact</a>
     </nav>
@@ -333,7 +341,7 @@ footer nav a{text-decoration:none;padding:6px 0}
   <div class="wrap two">
     <div class="stick">
       <h2>Let's build business together</h2>
-      <p class="lead">Share your requirement and we'll prepare a ready-to-send message. Send it on WhatsApp or by email — whichever suits you.</p>
+      <p class="lead">Share your requirement and it comes straight to our inbox — we'll reply by email. Prefer chatting? Send the same message on WhatsApp.</p>
       <ul class="ticks" style="margin-top:20px">
         <li>Product specifications tailored to your needs</li>
         <li>Private labelling and custom packaging available</li>
@@ -341,10 +349,11 @@ footer nav a{text-decoration:none;padding:6px 0}
       </ul>
     </div>
     <form id="form" novalidate>
+      <input type="text" id="f-hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <label>Your name *<input id="f-name" autocomplete="name" required></label>
       <label>Company<input id="f-co" autocomplete="organization"></label>
       <label>Country *<input id="f-country" autocomplete="country-name" required></label>
-      <label>Email<input id="f-email" type="email" autocomplete="email"></label>
+      <label>Email *<input id="f-email" type="email" autocomplete="email" required></label>
       <label class="full">Product(s) of interest *<input id="f-prod" placeholder="e.g. Turmeric powder, curcumin 3%, 60 mesh" required>
         <span class="pchips" id="pchips"></span></label>
       <label>Estimated quantity<input id="f-qty" placeholder="e.g. 1 x 20ft container"></label>
@@ -353,14 +362,15 @@ footer nav a{text-decoration:none;padding:6px 0}
         <div class="chk" id="svc" style="margin-top:6px"></div></div>
       <label class="full">Message<textarea id="f-msg" placeholder="Anything else we should know — quality standards, timelines, certifications…"></textarea></label>
       <div class="full" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-        <button class="btn wa" type="submit"><img class="i" src="whatsapp.png" alt="" width="24" height="24">Prepare my inquiry</button>
+        <button class="btn gold" type="submit" id="f-submit">Send inquiry</button>
         <span class="err" id="err" role="alert"></span>
       </div>
       <div class="out" id="out">
+        <p id="sent" role="status" style="margin:0 0 10px;font-weight:700"></p>
         <pre id="preview"></pre>
         <div class="row">
           <a class="btn wa" id="send-wa" target="_blank" rel="noopener"><img class="i" src="whatsapp.png" alt="" width="24" height="24">Send on WhatsApp</a>
-          <a class="btn mail" id="send-mail">Send by email</a>
+          <a class="btn mail" id="send-mail">Open in my email app</a>
           <button class="btn mini" type="button" id="copy">Copy message</button>
         </div>
       </div>
@@ -374,11 +384,8 @@ footer nav a{text-decoration:none;padding:6px 0}
     <p class="lead">We reply to every inquiry. Reach us directly on WhatsApp for the fastest response.</p>
     <div class="cards">
       <div class="c"><h3>WhatsApp</h3><a href="https://wa.me/917219582987" target="_blank" rel="noopener">+91 72195 82987</a></div>
-      <div class="c"><h3>Email</h3><a href="mailto:trueleafinternational@gmail.com">trueleafinternational<wbr>@gmail.com</a></div>
-      <!-- PLACEHOLDERS: replace with real details or delete the card -->
-      <div class="c ph"><span class="tag">Placeholder</span><h3>Office address</h3><strong>Street, City, State, PIN — India</strong></div>
-      <div class="c ph"><span class="tag">Placeholder</span><h3>Business registration</h3><strong>IEC: ——— · GSTIN: ———</strong></div>
-      <div class="c ph"><span class="tag">Placeholder</span><h3>Business hours</h3><strong>Mon–Sat, 10:00–18:00 IST</strong></div>
+      <div class="c"><h3>Email</h3><a href="mailto:info@trueleafgmail.com">info<wbr>@trueleafgmail.com</a></div>
+      <div class="c"><h3>Office address</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=36%2C+Nalanda+Nagar%2C+Nari+Road%2C+Nagpur+440026" target="_blank" rel="noopener">36, Nalanda Nagar, Nari Road, Near Dadaji Hardware, Nagpur – 440026, Maharashtra, India</a></div>
     </div>
   </div>
 </section>
@@ -386,14 +393,14 @@ footer nav a{text-decoration:none;padding:6px 0}
 <footer>
   <div class="fgrid">
     <div>
-      <a class="brand" href="#top" style="color:#fff"><svg width="38" height="38"><use href="#leaf"/></svg><span>TRUELEAF<small>INTERNATIONAL</small></span></a>
+      <a class="flogo" href="#top"><img src="images/logo.png" alt="TrueLeaf International — Natural Goodness. Global Reach." width="159" height="110"></a>
       <p class="big" style="margin-top:18px">Let's build business together.</p>
       <p style="margin:0">Trust | Quality | Transparency | Global Trade</p>
     </div>
     <nav aria-label="Footer"><a href="#about">About</a><a href="#strengths">Strengths</a><a href="#process">Process</a><a href="#products">Products</a><a href="#inquiry">Inquiry</a><a href="#contact">Contact</a>
       <!-- PLACEHOLDER: add social links, e.g. <a href="https://www.linkedin.com/company/...">LinkedIn</a> --></nav>
   </div>
-  <div class="copy"><span>© <span id="yr"></span> TRUELEAF INTERNATIONAL. All rights reserved.</span><a href="mailto:trueleafinternational@gmail.com">trueleafinternational@gmail.com</a></div>
+  <div class="copy"><span>© <span id="yr"></span> TRUELEAF INTERNATIONAL. All rights reserved.</span><a href="mailto:info@trueleafgmail.com">info@trueleafgmail.com</a></div>
 </footer>
 
 <a class="float" href="https://wa.me/917219582987?text=Hello%20TrueLeaf%20International" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><img src="whatsapp.png" alt="" width="64" height="64"></a>
@@ -415,7 +422,7 @@ footer nav a{text-decoration:none;padding:6px 0}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const WA='917219582987',MAIL='trueleafinternational@gmail.com';
+const WA='917219582987',MAIL='info@trueleafgmail.com';
 $('yr').textContent=new Date().getFullYear();
 
 const menu=$('menu'),links=$('links');
@@ -591,9 +598,10 @@ $('form').addEventListener('input',()=>{try{const d={};['f-name','f-co','f-count
 $('form').addEventListener('submit',e=>{
  e.preventDefault();
  const v=k=>$(k).value.trim();
- const miss=[['f-name','name'],['f-country','country'],['f-prod','product']].filter(([k])=>!v(k));
+ if(v('f-hp'))return;
+ const miss=[['f-name','name'],['f-email','email'],['f-country','country'],['f-prod','product']].filter(([k])=>!v(k));
  if(miss.length){$('err').textContent='Please add your '+miss.map(m=>m[1]).join(', ')+'.';$(miss[0][0]).focus();return}
- if(v('f-email')&&!/^\S+@\S+\.\S+$/.test(v('f-email'))){$('err').textContent='Please check your email address.';$('f-email').focus();return}
+ if(!/^\S+@\S+\.\S+$/.test(v('f-email'))){$('err').textContent='Please check your email address.';$('f-email').focus();return}
  $('err').textContent='';
  const svc=[...document.querySelectorAll('#svc input:checked')].map(c=>c.value);
  const rows=[['Name',v('f-name')],['Company',v('f-co')],['Country',v('f-country')],['Email',v('f-email')],['Product(s)',v('f-prod')],
@@ -602,7 +610,17 @@ $('form').addEventListener('submit',e=>{
  $('preview').textContent=msg;
  $('send-wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
  $('send-mail').href='mailto:'+MAIL+'?subject='+encodeURIComponent('Sourcing inquiry — '+v('f-prod'))+'&body='+encodeURIComponent(msg);
- $('out').classList.add('show');$('out').scrollIntoView({behavior:'smooth',block:'nearest'});
+ const out=$('out'),sent=$('sent'),btn=$('f-submit');
+ sent.textContent='Sending your inquiry…';sent.style.color='';out.classList.add('show');btn.disabled=true;
+ const data={name:v('f-name'),email:v('f-email'),company:v('f-co'),country:v('f-country'),product:v('f-prod'),quantity:v('f-qty'),
+  destination_port:v('f-port'),services:svc.join(', '),message:v('f-msg'),
+  _subject:'New sourcing inquiry — '+v('f-prod')+' ('+v('f-country')+')',_template:'table',_captcha:'false'};
+ fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+  .then(r=>r.json().catch(()=>({})).then(j=>{if(!r.ok||String(j.success)==='false')throw new Error(j.message||'failed')}))
+  .then(()=>{sent.textContent='Thank you! Your inquiry has been sent to '+MAIL+'. We will reply to '+v('f-email')+' soon.';sent.style.color='var(--leaf2)';
+    toast('Inquiry sent');try{localStorage.removeItem('tl-inq')}catch(e){}})
+  .catch(()=>{sent.textContent='We couldn\'t send this automatically. Please send it on WhatsApp or by email using the buttons below.';sent.style.color='var(--coral)'})
+  .finally(()=>{btn.disabled=false;out.scrollIntoView({behavior:'smooth',block:'nearest'})});
 });
 $('copy').addEventListener('click',()=>{try{navigator.clipboard.writeText(msg).then(()=>toast('Message copied'),()=>toast('Select the text above to copy'))}catch(e){toast('Select the text above to copy')}});
 

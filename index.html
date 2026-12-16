@@ -51,7 +51,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;color:var(--leaf);box-sh
 .lang button[aria-pressed=true]{background:#0e4d36;color:#fff}
 :root[lang=hi] h1,:root[lang=hi] h2,:root[lang=hi] h3,:root[lang=mr] h1,:root[lang=mr] h2,:root[lang=mr] h3{line-height:1.32}
 :root[lang=hi] body,:root[lang=mr] body{line-height:1.7}
-@media(max-width:900px){.lang{margin-left:auto}.nav .menu{margin-left:0}}
+@media(max-width:1180px){.lang{margin-left:auto}.nav .menu{margin-left:0}}
 @media(max-width:400px){.lang button{padding:0 8px;font-size:13px}}
 .soc{display:flex;gap:2px;align-items:center}
 .soc a{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;color:var(--leaf);text-decoration:none}
@@ -59,14 +59,16 @@ header{position:sticky;top:0;z-index:20;background:#fff;color:var(--leaf);box-sh
 footer .soc{margin-top:14px;gap:8px}footer .soc a{color:#fff;border:1px solid rgba(255,255,255,.3)}footer .soc a:hover{background:rgba(255,255,255,.12)}
 .c .sl{display:flex;align-items:center;gap:10px;font-size:16px;margin-top:4px}.c .sl svg{width:22px;height:22px;flex:none;color:var(--leaf2)}
 .c a+a{margin-top:6px}
-@media(max-width:1280px){.nav>.soc{display:none}}
+@media(max-width:1480px){.nav>.soc{display:none}}
 .flogo{display:inline-block;background:#fff;border-radius:16px;padding:12px 18px}
 .flogo img{height:110px;width:auto;display:block}
 .links{display:flex;gap:4px;margin-left:auto}
-.links a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;color:#0e4d36}
+.links a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;color:#0e4d36;white-space:nowrap}
 .links a:hover{background:#eef3ec}
+.links a.navq{background:var(--gold);color:#1b1404;padding:10px 18px;border-radius:999px;margin-left:6px;font-weight:700}
+.links a.navq:hover{background:#e2a50f}
 .menu{display:none;margin-left:auto;background:none;border:0;color:#0e4d36;width:44px;height:44px;cursor:pointer}
-@media(max-width:900px){.menu{display:block}.links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;padding:8px 16px 16px;box-shadow:0 12px 20px rgba(0,0,0,.08)}.links.open{display:flex}.nav .wa{display:none}}
+@media(max-width:1180px){.menu{display:block}.links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;padding:8px 16px 16px;box-shadow:0 12px 20px rgba(0,0,0,.08)}.links.open{display:flex}.nav .wa{display:none}.links a.navq{margin:8px 0 0;text-align:center}}
 /* hero */
 .hero{background:var(--leaf);color:#fff;padding:clamp(36px,5vw,72px) max(5vw,16px) 0;overflow:hidden}
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;max-width:1240px;margin:0 auto}
@@ -242,7 +244,7 @@ footer nav a{text-decoration:none;padding:6px 0}
   <div class="nav">
     <a class="brand" href="#top"><img src="images/logo.png" alt="TrueLeaf International — Natural Goodness. Global Reach." width="87" height="60"></a>
     <nav class="links" id="links">
-      <a href="#about">About</a><a href="#strengths">Strengths</a><a href="#process">Process</a><a href="#products">Products</a><a href="#why">Why us</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#strengths">Strengths</a><a href="#process">Process</a><a href="#products">Products</a><a href="#why">Why us</a><a href="#contact">Contact</a><a href="#inquiry" class="navq">Inquiry</a>
     </nav>
     <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="hi" aria-pressed="false" lang="hi">हिंदी</button><button type="button" data-lang="mr" aria-pressed="false" lang="mr">मराठी</button></div>
     <div class="soc"><a href="https://www.instagram.com/trueleaf_international/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a><a href="https://www.linkedin.com/company/trueleaf-international/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#li"/></svg></a></div>
@@ -442,6 +444,8 @@ footer nav a{text-decoration:none;padding:6px 0}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Web3Forms access key for trueleafinternational@gmail.com — paste it here to email inquiries straight to the inbox */
+const W3F_KEY='';
 const WA='917219582987',MAIL='trueleafinternational@gmail.com',MAIL2='info@trueleafinternational.com';
 $('yr').textContent=new Date().getFullYear();
 
@@ -625,17 +629,21 @@ $('form').addEventListener('submit',e=>{
  $('preview').textContent=msg;
  $('send-wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
  $('send-mail').href='mailto:'+MAIL2+'?cc='+MAIL+'&subject='+encodeURIComponent('Sourcing inquiry — '+v('f-prod'))+'&body='+encodeURIComponent(msg);
- const out=$('out'),sent=$('sent'),btn=$('f-submit');
- sent.textContent='Sending your inquiry…';sent.style.color='';out.classList.add('show');btn.disabled=true;
- const data={name:v('f-name'),email:v('f-email'),company:v('f-co'),country:v('f-country'),product:v('f-prod'),quantity:v('f-qty'),
-  destination_port:v('f-port'),services:svc.join(', '),message:v('f-msg'),
-  _subject:'New sourcing inquiry — '+v('f-prod')+' ('+v('f-country')+')',_template:'table',_captcha:'false',_cc:MAIL2};
- fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
-  .then(r=>r.json().catch(()=>({})).then(j=>{if(!r.ok||String(j.success)==='false')throw new Error(j.message||'failed')}))
+ const out=$('out'),sent=$('sent'),btn=$('f-submit'),waURL=$('send-wa').href;
+ const fallback=()=>{sent.textContent='Your inquiry is ready in WhatsApp — just tap Send. You can also email it with the button below.';sent.style.color='var(--leaf2)'};
+ out.classList.add('show');
+ if(!W3F_KEY){let w=null;try{w=window.open(waURL,'_blank','noopener')}catch(err){}fallback();out.scrollIntoView({behavior:'smooth',block:'nearest'});return}
+ sent.textContent='Sending your inquiry…';sent.style.color='';btn.disabled=true;
+ const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),20000);
+ const data={access_key:W3F_KEY,subject:'New sourcing inquiry — '+v('f-prod')+' ('+v('f-country')+')',from_name:'TrueLeaf International website',
+  replyto:v('f-email'),name:v('f-name'),email:v('f-email'),company:v('f-co'),country:v('f-country'),product:v('f-prod'),quantity:v('f-qty'),
+  destination_port:v('f-port'),services:svc.join(', '),message:v('f-msg'),botcheck:''};
+ fetch('https://api.web3forms.com/submit',{method:'POST',signal:ctl.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+  .then(r=>r.json().catch(()=>({})).then(j=>{if(!r.ok||j.success===false)throw new Error(j.message||'failed')}))
   .then(()=>{sent.textContent='Thank you! Your inquiry has been sent. We will reply to you by email soon.';sent.style.color='var(--leaf2)';
     toast('Inquiry sent');try{localStorage.removeItem('tl-inq')}catch(e){}})
   .catch(()=>{sent.textContent='We couldn\'t send this automatically. Please send it on WhatsApp or by email using the buttons below.';sent.style.color='var(--coral)'})
-  .finally(()=>{btn.disabled=false;out.scrollIntoView({behavior:'smooth',block:'nearest'})});
+  .finally(()=>{clearTimeout(tm);btn.disabled=false;out.scrollIntoView({behavior:'smooth',block:'nearest'})});
 });
 $('copy').addEventListener('click',()=>{try{navigator.clipboard.writeText(msg).then(()=>toast('Message copied'),()=>toast('Select the text above to copy'))}catch(e){toast('Select the text above to copy')}});
 

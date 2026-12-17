@@ -1,0 +1,370 @@
+1|Nosotros
+2|Fortalezas
+3|Proceso
+4|Productos
+5|Por qué elegirnos
+6|Contacto
+7|Idioma
+8|Abrir menú
+9|Pie de página
+10|Cerrar
+11|TrueLeaf International — Calidad natural. Alcance global.
+12|Conectamos a compradores de todo el mundo con productos de calidad de la India
+13|TRUELEAF INTERNATIONAL es una empresa emergente con sede en la India dedicada al comercio internacional y la exportación — abastecimiento fiable, productos personalizados y soluciones comerciales competitivas para compradores de todo el mundo.
+14|Enviar una solicitud de abastecimiento
+15|Chatear por WhatsApp
+16|Exportando ahora:
+17|Makhana
+18|Moringa en polvo
+19|Moringa en polvo
+20|Cúrcuma
+21|Goma guar
+22|Goma guar en polvo
+23|India
+24|Compradores globales
+25|Confianza
+26|Calidad
+27|Transparencia
+28|Comercio global
+29|Comercio global
+30|Un buque portacontenedores con contenedores rotulados Confianza, Calidad, Transparencia y Comercio global, navegando por una ruta comercial desde la India
+31|Un socio exportador basado en la confianza y las relaciones a largo plazo
+32|Nos especializamos en comprender las diversas necesidades de los compradores internacionales y en ofrecer soluciones personalizadas a través de fabricantes fiables, redes de abastecimiento eficientes y una coordinación comercial profesional.
+33|Nuestro enfoque se basa en la confianza, la transparencia, la calidad del producto y las relaciones comerciales a largo plazo.
+34|Nuestra misión
+35|Ofrecer soluciones de abastecimiento fiables, productos de calidad y servicios profesionales de comercio internacional, construyendo relaciones comerciales significativas y duraderas en los mercados globales.
+36|Nuestras principales fortalezas
+37|Seleccione una fortaleza para ver cómo trabajamos para usted.
+38|Garantía de calidad y abastecimiento fiable
+39|Productos personalizados y marca blanca
+40|Soluciones comerciales competitivas
+41|Capacidades de abastecimiento flexibles
+42|Coordinación profesional de exportaciones
+43|Colaboramos con fabricantes y proveedores adecuados para obtener productos que cumplan las especificaciones del comprador y los estándares de calidad esperados.
+44|Ofrecemos soluciones personalizadas, como:
+45|Marca blanca y branding
+46|Embalaje y presentación del producto a medida
+47|Especificaciones del producto adaptadas a los requisitos del comprador
+48|Abastecimiento OEM/ODM y coordinación de fabricación, cuando sea posible
+49|Nos centramos en compras eficientes y buenas relaciones con proveedores para ofrecer precios competitivos sin comprometer la calidad.
+50|Buscamos entender las necesidades de cada negocio e identificar productos y soluciones de abastecimiento adecuados en distintas categorías.
+51|Desde la consulta inicial y la selección de productos hasta el procesamiento del pedido, la coordinación de documentos y la organización del envío, hacemos que el comercio internacional sea fluido y cómodo.
+52|Hablemos de su necesidad
+53|Coordinación profesional de exportaciones, de principio a fin
+54|Desde su primera consulta hasta que el envío sale del puerto, hacemos que el comercio internacional sea fluido y cómodo.
+55|Solicitud
+56|Solicitud.
+57|Selección de productos
+58|Selección de productos.
+59|Procesamiento del pedido
+60|Procesamiento del pedido.
+61|Documentación
+62|Documentación.
+63|Envío
+64|Envío.
+65|Usted nos indica el producto, las especificaciones, la cantidad y el destino. Estudiamos su necesidad en detalle.
+66|Identificamos fabricantes y productos que se ajustan a sus especificaciones y expectativas de calidad.
+67|Precios, marca, embalaje y condiciones se acuerdan con transparencia, y su pedido se realiza y coordina con el proveedor.
+68|Coordinamos la documentación de exportación necesaria para su envío.
+69|Organizamos el envío y le mantenemos informado hasta que su mercancía esté en camino.
+70|Anterior
+71|Siguiente
+72|Nuestros productos
+73|Productos agrícolas indios de primera calidad, procedentes de regiones de cultivo cuidadosamente seleccionadas y envasados según sus especificaciones. Abra un producto para ver todas sus especificaciones.
+74|Fox nut / nuez de Gorgon · Euryale ferox
+75|Semillas comestibles infladas de Euryale ferox — un ingrediente de snack ligero, nutritivo y de cultivo orgánico.
+76|Orgánico
+77|Vida útil de 12 meses
+78|Humedad máx. 1 %
+79|Ver especificaciones
+80|Solicitar cotización
+81|Polvo de hojas de Moringa oleifera
+82|Polvo verde intenso de hojas secas del árbol de moringa — rico en proteínas, versátil y disponible en tamaños de malla a medida.
+83|Pedido mínimo 500 kg
+84|Proteína 23–25 %
+85|Vida útil de 18–24 meses
+86|La bondad dorada natural de la India
+87|Cúrcuma india premium — rizomas enteros secos, polvo fino y orgánica — con curcumina, malla y grado personalizables.
+88|Curcumina 2–8 %
+89|Grado A / B / C
+90|Grados alimentario, de hidratación rápida e industrial
+91|Espesante, estabilizante y emulsionante natural para alimentación, farmacia, cosmética, textil, papel, minería y perforación petrolera.
+92|3 grados
+93|Malla 200
+94|Envase de 25 kg
+95|¿Busca otro producto?
+96|Nos abastecemos en distintas categorías de productos. Cuéntenos su necesidad y encontraremos fabricantes adecuados.
+97|Ver especificaciones del makhana
+98|Ver especificaciones de la moringa en polvo
+99|Ver especificaciones de la cúrcuma
+100|Ver especificaciones de la goma guar en polvo
+101|Makhana orgánico TrueLeaf (fox nuts) con envase minorista
+102|Moringa en polvo orgánica TrueLeaf con envase minorista
+103|Cúrcuma en polvo premium TrueLeaf
+104|Goma guar en polvo en un cuenco de madera con semillas y vainas de guar
+105|Goma guar en polvo en un cuenco de madera
+106|¿Por qué elegir TRUELEAF INTERNATIONAL?
+107|Soluciones personalizadas centradas en el comprador
+108|Coordinación fiable con proveedores y fabricantes
+109|Opciones flexibles de marca y embalaje
+110|Precios competitivos
+111|Comunicación transparente
+112|Compromiso con relaciones a largo plazo
+113|Construyamos negocios juntos
+114|Construyamos negocios juntos.
+115|Cuéntenos su necesidad y llegará directamente a nuestra bandeja de entrada; le responderemos por correo. ¿Prefiere chatear? Envíe el mismo mensaje por WhatsApp.
+116|Especificaciones del producto adaptadas a sus necesidades
+117|Marca blanca y embalaje personalizado disponibles
+118|Precios competitivos y transparentes
+119|Su nombre *
+120|Empresa
+121|País *
+122|Correo electrónico *
+123|Producto(s) de interés *
+124|Cantidad estimada
+125|Puerto de destino
+126|Servicios necesarios
+127|Abastecimiento
+128|Marca blanca
+129|Embalaje personalizado
+130|Muestras
+131|Documentación de exportación
+132|Mensaje
+133|Enviar solicitud
+134|Enviar por WhatsApp
+135|Abrir en mi app de correo
+136|Copiar mensaje
+137|p. ej. cúrcuma en polvo, curcumina 3 %, malla 60
+138|p. ej. 1 contenedor de 20 pies
+139|p. ej. Jebel Ali, Dubái
+140|Cualquier otra información útil — estándares de calidad, plazos, certificaciones…
+141|Complete todos los campos marcados con *.
+142|Revise su dirección de correo electrónico.
+143|Enviando su solicitud…
+144|¡Gracias! Su solicitud ha sido enviada. Le responderemos pronto por correo electrónico.
+145|No se pudo enviar automáticamente. Envíela por WhatsApp o por correo con los botones de abajo.
+146|Solicitud enviada
+147|Su solicitud está lista en WhatsApp — solo toque Enviar. También puede enviarla por correo con el botón de abajo.
+148|Añadido a su solicitud
+149|Mensaje copiado
+150|Seleccione el texto de arriba para copiarlo
+151|Contáctenos
+152|Respondemos a todas las solicitudes. Para una respuesta más rápida, escríbanos directamente por WhatsApp.
+153|Correo electrónico
+154|Dirección de la oficina
+155|36, Nalanda Nagar, Nari Road, cerca de Dadaji Hardware, Nagpur – 440026, Maharashtra, India
+156|Síganos
+157|Confianza | Calidad | Transparencia | Comercio global
+158|TRUELEAF INTERNATIONAL. Todos los derechos reservados.
+159|Preguntar por WhatsApp
+160|Chatee con nosotros por WhatsApp
+161|Fotos del makhana
+162|Fotos de la moringa en polvo
+163|Fotos de la cúrcuma
+164|Fotos de la goma guar en polvo
+165|Foto anterior
+166|Foto siguiente
+167|Mostrar foto 1
+168|Mostrar foto 2
+169|Mostrar foto 3
+170|Mostrar foto 4
+171|Makhana en stock a granel
+172|Makhana en la mano, mostrando tamaño y calidad
+173|Tipos de makhana: natural, tostado, caramelo, saborizado y chocolate
+174|Polvo de hojas de moringa verde intenso
+175|Moringa en polvo en sacos de exportación de 25 kg y 50 kg
+176|Cúrcuma en polvo en un cuenco de vidrio con raíces de cúrcuma frescas
+177|Cúrcuma en polvo TrueLeaf, envase minorista de 1 kg
+178|El makhana es la semilla comestible inflada de Euryale ferox, un cultivo acuático que crece en estanques, lagos y humedales. Se le llama comúnmente fox nut o nuez de Gorgon. Aunque en marketing a veces se usa el término «semilla de loto», el makhana proviene de Euryale ferox, no de la planta de loto.
+179|Nutrición y salud
+180|Macronutrientes y calorías (por 32 g secos):
+181|aproximadamente 106 calorías, ~4,9 g de proteína, poca grasa y carbohidratos complejos con fibra dietética.
+182|Minerales y antioxidantes:
+183|contiene calcio, magnesio, potasio, fósforo y hierro, además de antioxidantes como flavonoides y ácido gálico.
+184|Posibles beneficios:
+185|su bajo índice glucémico y su almidón resistente pueden favorecer el control del azúcar en sangre, la saciedad para controlar el peso y la salud cardíaca o digestiva.
+186|Precauciones:
+187|comer grandes cantidades puede causar hinchazón, gases o estreñimiento. Tenga en cuenta las raras alergias a frutos secos o los oxalatos si tiene tendencia a cálculos renales.
+188|Especificaciones
+189|Tipo
+190|Sabores y embalaje
+191|Según requerimiento
+192|Proceso de secado
+193|Proceso de conservación
+194|Aceite
+195|Embalaje
+196|A granel
+197|Estilo
+198|Seco
+199|Forma
+200|Redondo
+201|Tipo de cultivo
+202|Vida útil
+203|12 meses
+204|Humedad máx.
+205|Almacenamiento
+206|Lugar fresco y seco
+207|Especificación
+208|Higiénico, orgánico
+209|Ingredientes
+210|Fox nuts (makhana)
+211|El polvo de hojas de moringa se elabora deshidratando las hojas del árbol de moringa (Moringa oleifera) — llamado «drumstick» por sus vainas largas y delgadas — y moliéndolas hasta obtener un polvo fino.
+212|Es muy nutritivo y valioso para quienes carecen de nutrientes esenciales en su dieta. El polvo puede añadirse a guisos, currys y sopas, y también se usa como pasta para el cabello y la piel. El extracto de hoja de moringa se emplea como conservante alimentario natural y ayuda a prolongar la vida útil de la carne al reducir la oxidación.
+213|Tradicionalmente valorado por
+214|Apoyar el hígado y nutrir la piel y el cabello con el uso regular
+215|Aportar oxígeno y vitaminas a las raíces para un cabello más sano
+216|Favorecer la salud ósea con vitaminas esenciales
+217|Favorecer una buena salud cerebral
+218|Aliviar el malestar estomacal y favorecer la digestión
+219|Ayudar a moderar los niveles de azúcar en sangre y colesterol
+220|Ricos antioxidantes que ayudan a revitalizar la piel
+221|Propiedades antiinflamatorias naturales
+222|Solo información general; no es consejo médico.
+223|Información comercial
+224|Pedido mínimo
+225|Sacos de papel kraft de 10 kg, 20 kg, 25 kg o tambores de fibra con bolsa interior de LDPE / aluminio
+226|Embalaje personalizado
+227|Sí
+228|Presentaciones disponibles
+229|Polvo fino de hojas, moringa en polvo orgánica
+230|18–24 meses
+231|Contenido de humedad
+232|Menos del 8 % (estándar, para evitar grumos / moho)
+233|Contenido de proteína
+234|23–25 % (según origen y procesamiento)
+235|Origen
+236|India (Tamil Nadu, Andhra Pradesh, Gujarat)
+237|Código SA
+238|1211 90 29 o 0712 90 90
+239|Certificaciones
+240|ISO, HACCP, FSSAI, APEDA, Orgánico
+241|Especificaciones del producto
+242|Pureza
+243|100 % hoja seca de Moringa oleifera
+244|Máx. 7–8 % (clave para la estabilidad)
+245|Cenizas totales
+246|Máx. 10 % (base seca)
+247|Cenizas insolubles en ácido
+248|Máx. 1,0 %
+249|Mín. 23 % (estándar) a >28 % (premium)
+250|Color
+251|Verde brillante / intenso (premium) a verde apagado / marrón (estándar)
+252|Metales pesados
+253|Plomo < 3 ppm; arsénico < 1 ppm (estrictamente regulado)
+254|Salmonela
+255|Ausente en 25 g
+256|Tamaño de malla
+257|Malla 80–100 (general) a 120–200 (superfina)
+258|TRUELEAF INTERNATIONAL se compromete a suministrar cúrcuma india de primera calidad a los mercados globales. Procedente de regiones productoras de la India cuidadosamente seleccionadas, nuestra cúrcuma destaca por su intenso color amarillo dorado, su aroma distintivo y su sabor característico.
+259|Nos centramos en la calidad, la uniformidad y la satisfacción del cliente, con productos de cúrcuma aptos para la industria alimentaria, la fabricación de especias, la distribución mayorista y el comercio internacional.
+260|Nuestros productos de cúrcuma
+261|Rizomas de cúrcuma enteros secos
+262|— rizomas de cúrcuma cuidadosamente seleccionados y secados, de color amarillo dorado natural y aroma característico. Aptos para procesadores de especias, mayoristas e industrias de molienda.
+263|Cúrcuma en polvo
+264|— finamente molida, de aspecto amarillo dorado intenso y sabor distintivo. Ideal para cocinar, la industria alimentaria, mezclas de condimentos y fabricantes de especias.
+265|Cúrcuma orgánica
+266|— producida con prácticas agrícolas orgánicas certificadas, sujeta a la certificación aplicable y a la disponibilidad. Apta para compradores que buscan especias orgánicas.
+267|Especificaciones de la cúrcuma en polvo
+268|Materia prima
+269|Rizomas premium de Erode / Salem / Nizamabad
+270|Contenido de curcumina
+271|2–8 % (personalizable)
+272|Valor de color ASTA
+273|60–100 (personalizable)
+274|Humedad
+275|10 % máx.
+276|7 % máx.
+277|1,5 % máx.
+278|Aceite volátil
+279|1,5 % mín.
+280|Grado
+281|A, B, C (personalizable)
+282|Procesamiento
+283|Molida a máquina, tamizada, envasada
+284|Forma
+285|Polvo fino
+286|Uso de exportación
+287|Alimentación, especias, industria, venta minorista
+288|Envasado
+289|5 kg, 25 kg, 40 kg, 50 kg — sacos de PP / sacos de yute / sacos kraft
+290|TRUELEAF INTERNATIONAL es un nombre de confianza en el mercado global, especializado en la exportación de goma guar en polvo de primera calidad. Conocida por su versatilidad y sus amplias aplicaciones, nuestra goma guar en polvo se procesa bajo estrictos estándares de calidad para garantizar pureza, uniformidad y un excelente rendimiento en cada industria.
+291|Ofrecemos goma guar en polvo de alta calidad, ampliamente utilizada en las industrias alimentaria, farmacéutica, textil, papelera y de perforación petrolera. Sus propiedades naturales espesantes, estabilizantes y emulsionantes la convierten en un ingrediente valioso para diversas formulaciones. Ya sea para procesamiento de alimentos, cosmética o uso industrial, nuestro producto ofrece siempre resultados superiores.
+292|Grados
+293|Grado alimentario
+294|Grado de hidratación rápida
+295|Grado industrial y técnico
+296|Goma guar en polvo — grado alimentario
+297|Viscosidad
+298|Viscosidad media
+299|Malla
+300|Mín. 95 % (pasa malla 100)
+301|Polvo
+302|Blanco hueso
+303|Aspecto del grado
+304|Polvo fino blanco
+305|Aspecto
+306|Polvo grueso blanco
+307|Bajo en proteína
+308|Tamaño del envase
+309|2 años
+310|Parámetros de calidad
+311|Viscosidad Brookfield (en frío, solución al 1 %)
+312|Contenido de goma
+313|80 % mín.
+314|Proteína
+315|5 % máx.
+316|Contenido de cenizas
+317|1 % máx.
+318|Residuo insoluble en ácido
+319|3 % máx.
+320|Grasa
+321|0,8 % máx.
+322|Almidón
+323|Negativo
+324|Microbiología
+325|Recuento de aerobios en placa
+326|Mohos y levaduras
+327|Coliformes
+328|Negativo / g
+329|E. coli
+330|Industrias
+331|Farmacéutica
+332|Papel
+333|Alimentación
+334|Lácteos
+335|Cosmética
+336|Alimentos para mascotas
+337|Panadería
+338|Textil
+339|Aplicaciones
+340|Procesamiento de alimentos
+341|Productos lácteos
+342|Productos de panadería
+343|Aderezos para ensaladas y salsas
+344|Mezclas instantáneas
+345|Bebidas
+346|Queso procesado
+347|Cosméticos
+348|Industrias papelera y textil
+349|Goma guar de hidratación rápida
+350|Viscosidad alta
+351|Mín. 99 % (pasa malla 200)
+352|Polvo fino blanco / blanco pálido
+353|4 % máx.
+354|Minería
+355|Perforación petrolera
+356|Perforación de pozos de petróleo y gas
+357|Industria minera
+358|Estampado textil
+359|Industria papelera
+360|Goma guar de grado industrial y técnico
+361|Mín. 95 % (pasa malla 200)
+362|24 meses
+363|Perforación de petróleo y gas
+364|Tratamiento de agua
+365|Formulaciones contra incendios
+366|Procesamiento de tabaco
+367|Fotografía y emulsiones fotográficas
+368|Industria cerámica
+369|Fabricación de papel
+370|Procesamiento textil

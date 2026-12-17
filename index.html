@@ -59,6 +59,9 @@ header{position:sticky;top:0;z-index:20;background:#fff;color:var(--leaf);box-sh
 footer .soc{margin-top:14px;gap:8px}footer .soc a{color:#fff;border:1px solid rgba(255,255,255,.3)}footer .soc a:hover{background:rgba(255,255,255,.12)}
 .c .sl{display:flex;align-items:center;gap:10px;font-size:16px;margin-top:4px}.c .sl svg{width:22px;height:22px;flex:none;color:var(--leaf2)}
 .c a+a{margin-top:6px}
+.c a.em{font-size:16px}
+@media(min-width:1150px){#contact .cards{grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr) minmax(0,1.25fr) minmax(0,.8fr)}}
+@media(min-width:640px) and (max-width:1149px){#contact .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:1480px){.nav>.soc{display:none}}
 .flogo{display:inline-block;background:#fff;border-radius:16px;padding:12px 18px}
 .flogo img{height:110px;width:auto;display:block}
@@ -237,6 +240,7 @@ footer nav a{text-decoration:none;padding:6px 0}
   <symbol id="leaf" viewBox="0 0 40 40"><path d="M8 32C6 18 16 6 34 6c1 17-9 28-24 27" fill="#f4b41a"/><path d="M9 32C15 24 21 18 28 12" stroke="#0e4d36" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
   <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></symbol>
   <symbol id="li" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11v6M8 7.6v.01M12 17v-6M12 14c0-1.9 1-3 2.5-3S17 12 17 14v3" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 8H14c-1.1 0-1.8.7-1.8 1.9V21M10 13h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
   <symbol id="ok" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#0e4d36"/><path d="M12 20.5l5.5 5.5L28.5 14" fill="none" stroke="#f4b41a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -247,7 +251,7 @@ footer nav a{text-decoration:none;padding:6px 0}
       <a href="#about">About</a><a href="#strengths">Strengths</a><a href="#process">Process</a><a href="#products">Products</a><a href="#why">Why us</a><a href="#contact">Contact</a><a href="#inquiry" class="navq">Inquiry</a>
     </nav>
     <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="hi" aria-pressed="false" lang="hi">हिंदी</button><button type="button" data-lang="mr" aria-pressed="false" lang="mr">मराठी</button></div>
-    <div class="soc"><a href="https://www.instagram.com/trueleaf_international/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a><a href="https://www.linkedin.com/company/trueleaf-international/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#li"/></svg></a></div>
+    <div class="soc"><a href="https://www.instagram.com/trueleaf_international/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a><a href="https://www.linkedin.com/company/trueleaf-international/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#li"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597730877423" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#fb"/></svg></a></div>
     <a class="btn wa" href="https://wa.me/917219582987" target="_blank" rel="noopener"><img class="i" src="whatsapp.png" alt="" width="24" height="24">WhatsApp</a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>
@@ -404,9 +408,9 @@ footer nav a{text-decoration:none;padding:6px 0}
     <p class="lead">We reply to every inquiry. Reach us directly on WhatsApp for the fastest response.</p>
     <div class="cards">
       <div class="c"><h3>WhatsApp</h3><a href="https://wa.me/917219582987" target="_blank" rel="noopener">+91 72195 82987</a></div>
-      <div class="c"><h3>Email</h3><a href="mailto:info@trueleafinternational.com">info<wbr>@trueleafinternational<wbr>.com</a><a href="mailto:trueleafinternational@gmail.com">trueleafinternational<wbr>@gmail.com</a></div>
+      <div class="c"><h3>Email</h3><a class="em" href="mailto:info@trueleafinternational.com">info@trueleafinternational.com</a><a class="em" href="mailto:trueleafinternational@gmail.com">trueleafinternational<wbr>@gmail.com</a></div>
       <div class="c"><h3>Office address</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=36%2C+Nalanda+Nagar%2C+Nari+Road%2C+Nagpur+440026" target="_blank" rel="noopener">36, Nalanda Nagar, Nari Road, Near Dadaji Hardware, Nagpur – 440026, Maharashtra, India</a></div>
-      <div class="c"><h3>Follow us</h3><a class="sl" href="https://www.instagram.com/trueleaf_international/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>Instagram</a><a class="sl" href="https://www.linkedin.com/company/trueleaf-international/" target="_blank" rel="noopener"><svg><use href="#li"/></svg>LinkedIn</a></div>
+      <div class="c"><h3>Follow us</h3><a class="sl" href="https://www.instagram.com/trueleaf_international/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>Instagram</a><a class="sl" href="https://www.linkedin.com/company/trueleaf-international/" target="_blank" rel="noopener"><svg><use href="#li"/></svg>LinkedIn</a><a class="sl" href="https://www.facebook.com/profile.php?id=61597730877423" target="_blank" rel="noopener"><svg><use href="#fb"/></svg>Facebook</a></div>
     </div>
   </div>
 </section>
@@ -417,7 +421,7 @@ footer nav a{text-decoration:none;padding:6px 0}
       <a class="flogo" href="#top"><img src="images/logo.png" alt="TrueLeaf International — Natural Goodness. Global Reach." width="159" height="110"></a>
       <p class="big" style="margin-top:18px">Let's build business together.</p>
       <p style="margin:0">Trust | Quality | Transparency | Global Trade</p>
-      <div class="soc"><a href="https://www.instagram.com/trueleaf_international/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a><a href="https://www.linkedin.com/company/trueleaf-international/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#li"/></svg></a></div>
+      <div class="soc"><a href="https://www.instagram.com/trueleaf_international/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a><a href="https://www.linkedin.com/company/trueleaf-international/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#li"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597730877423" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#fb"/></svg></a></div>
     </div>
     <nav aria-label="Footer"><a href="#about">About</a><a href="#strengths">Strengths</a><a href="#process">Process</a><a href="#products">Products</a><a href="#inquiry">Inquiry</a><a href="#contact">Contact</a></nav>
   </div>

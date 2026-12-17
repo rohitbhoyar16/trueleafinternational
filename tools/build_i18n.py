@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from translations import T  # noqa: E402
 
-KEEP_ENGLISH = {"WhatsApp", "Instagram", "LinkedIn", "info", ".com", "trueleafinternational"}
+KEEP_ENGLISH = {"WhatsApp", "Instagram", "LinkedIn", "Facebook", "info", ".com", "trueleafinternational"}
 
 hi, mr, seen = {}, {}, set()
 for en, h, m in T:
